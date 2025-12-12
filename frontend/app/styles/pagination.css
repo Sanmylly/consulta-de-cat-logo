@@ -1,0 +1,60 @@
+.pagination-controls {
+  display: flex;
+  flex-direction: row;
+  align-self: center;
+  gap: var(--space-lg);
+}
+.pagination-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-sm);
+  background: var(--background-dark);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  color: var(--text-primary);
+  font-family: var(--Lora);
+  font-weight: 300;
+  font-size: 0.9vw;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  min-width: 120px;
+}
+
+.pagination-controls button:hover:not(:disabled) {
+  border-color: var(--primary-color);
+  color: white;
+  background-color: var(--primary-color);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.pagination-controls button:hover:not(:disabled)::before {
+  opacity: 1;
+}
+
+.pagination-controls button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.pagination-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.pagination-controls button:disabled::before {
+  opacity: 0;
+}
+
+.pagination-controls.loading button {
+  pointer-events: none;
+}
+
+.pagination-controls.loading button::after {
+  animation: spin 1s linear infinite;
+}
+
+

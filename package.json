@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "socket.io": "^4.7.5"
+  },
+  "scripts": {
+    "start-Backend": "cd .\\backend\\ && npm start",
+    "start-Frontend": "cd .\\Front-end && npm run --watch host",
+    "start": "concurrently \"npm run start-Backend\" \"npm run start-Frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
